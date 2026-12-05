@@ -117,7 +117,7 @@ específico y termina siendo un proyecto que se mantiene solo.
 <div align="center">
 
 <a href="https://github.com/KODETXO"><img src="https://img.shields.io/badge/GitHub-KODETXO-1e1b4b?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
-<a href="markosgdg@gmail.com"><img src="https://img.shields.io/badge/Email-Escr%C3%ADbeme-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="mailto:markosgdg@gmail.com"><img src="https://img.shields.io/badge/Email-Escr%C3%ADbeme-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/><br/>
 
